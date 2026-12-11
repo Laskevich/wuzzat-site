@@ -3,36 +3,88 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wuzzat – Is this person real?</title>
-<meta name="description" content="Check if a profile photo shows up elsewhere online. Spot fake profiles, catfishing and romance scams. No subscription.">
-<link rel="stylesheet" href="style.css">
+<title>Wuzzat – Is this profile real?</title>
+<meta name="description" content="See where a face appears on public websites before you trust someone you met online. Spot fake profiles, catfishing and romance scams. Plus, identify anything from a photo.">
+<meta name="theme-color" content="#15191B">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wuzzat – Is this profile real?">
+<meta property="og:description" content="See where a face appears on public websites before you trust someone you met online.">
+<meta property="og:url" content="https://wuzzat.app/">
+<meta property="og:image" content="https://wuzzat.app/img/icon-512.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="landing.css">
 </head>
 <body>
-<main>
-<header>
-  <a href="./">Wuzzat</a>
-  <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+
+<header class="nav wrap">
+  <a class="logo" href="./"><img src="img/favicon.png" alt="" width="30" height="30">Wuzzat</a>
+  <nav><a href="#how">How it works</a><a href="#plans">Plans</a><a href="support.html">Support</a></nav>
 </header>
 
-<h1>Is this person real?</h1>
-<p>Wuzzat checks where a profile photo shows up online, so you can spot fake profiles, catfishing and romance scams before you trust someone you met online.</p>
+<main>
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>Is this profile real?</h1>
+    <p class="lead">Add a photo of someone you met online and see where their face appears on public websites, in minutes. Spot fake profiles, catfishing and romance scams before you trust them.</p>
+    <div class="cta">
+      <!-- Release: the link starts working when the app is live; then remove the "Coming soon" line. -->
+      <a class="badge" href="https://apps.apple.com/app/id6843115462"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
+      <span class="pill">No sign up required</span>
+    </div>
+    <p class="soon">Coming soon to the App Store · US, Canada, Australia and New Zealand</p>
+  </div>
+  <img class="mascot" src="img/mascot.webp" alt="Wuzzat mascot, a raccoon detective with a magnifying glass" width="280" height="355">
+</section>
 
-<h2>How it works</h2>
-<ol>
-  <li>Pick a photo of the person you're talking to.</li>
-  <li>Wuzzat searches public web pages for similar faces.</li>
-  <li>See possible matches with links, and decide for yourself.</li>
-</ol>
+<section id="how" class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><b>1</b><h3>Add a photo</h3><p>Pick a profile photo or a screenshot. If there are several people, tap the face you want to check.</p></li>
+    <li><b>2</b><h3>We search the web</h3><p>Social networks, news, blogs, forums and scam reports, all in one check.</p></li>
+    <li><b>3</b><h3>See possible matches</h3><p>Each match links to the page where a similar face appears. You decide what it means.</p></li>
+  </ol>
+</section>
 
-<h2>Pay per check</h2>
-<p>Simple monthly plans from 1 check a month, cancel anytime. Your checks never expire, and a check that fails on our side is free.</p>
+<section class="wrap">
+  <h2>Two tools in one app</h2>
+  <div class="cards">
+    <div class="card"><span class="ic" aria-hidden="true">👤</span><h3>Catfish check</h3><p>Find out if a face shows up under other names, on scam reports or on stock photo sites.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">📷</span><h3>Identify anything</h3><p>Sneakers, plants, dog breeds, gadgets, landmarks. 10 free searches to start.</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🔒</span><h3>Private by design</h3><p>No account, no email, no ads. Photos are deleted right after the search.</p></div>
+  </div>
+</section>
 
-<h2>Privacy first</h2>
-<p>We don't keep your photo. Results are saved for 30 days and you can delete them any time. No ads, no analytics. Read the <a href="privacy.html">Privacy Policy</a>.</p>
+<section id="plans" class="wrap">
+  <h2>Simple plans</h2>
+  <p class="sub">1 check = 1 photo searched across the web.</p>
+  <div class="plans">
+    <div class="plan"><h3>Basic</h3><div class="price">$3.99<small>/month</small></div><p>1 check a month</p><p class="per">$3.99 per check</p><p class="lens">+20 object searches a month</p></div>
+    <div class="plan hi"><span class="tag">Most popular</span><h3>Plus</h3><div class="price">$8.99<small>/month</small></div><p>5 checks a month</p><p class="per">$1.80 per check</p><p class="lens">+50 object searches a month</p></div>
+    <div class="plan"><span class="tag teal">Best value</span><h3>Pro</h3><div class="price">$19.99<small>/month</small></div><p>15 checks a month</p><p class="per">$1.33 per check</p><p class="lens">+100 object searches a month</p></div>
+  </div>
+  <ul class="promises">
+    <li>Your checks never expire, even if you cancel.</li>
+    <li>A check is used only when the search finishes.</li>
+    <li>Cancel anytime in your iPhone Settings. Subscribers can add extra checks when they run out.</li>
+  </ul>
+  <p class="fine">Prices in US dollars. Local prices are shown in the App Store.</p>
+</section>
 
-<p class="muted">Possible matches may be a different person. Always verify before acting.</p>
-
-<footer>© 2026 Laziz Safaev · <a href="support.html">Support</a></footer>
+<section class="wrap">
+  <div class="safe">
+    <h2>Use it to stay safe</h2>
+    <p>Results are possible matches, not proof: a similar face can belong to a different person. Wuzzat is for checking people you are about to trust, not for tracking or harassing anyone. Read our <a href="terms.html">Terms</a>.</p>
+    <p>See yourself in someone's results and want it gone? <a href="remove.html">Remove my photo</a>.</p>
+  </div>
+</section>
 </main>
+
+<footer class="wrap">
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a><a href="remove.html">Remove my photo</a></nav>
+  <p>© 2026 Laziz Safaev. Apple and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc., registered in the U.S. and other countries.</p>
+</footer>
+
 </body>
 </html>
