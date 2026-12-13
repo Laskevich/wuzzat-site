@@ -14,16 +14,17 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="muted">Effective date: December 10, 2026</p>
+<p class="muted">Effective date: December 14, 2026</p>
 
 <p>Wuzzat ("the app") is developed by Laziz Safaev ("we", "us"). Wuzzat helps you check whether a photo of someone you are in contact with online appears elsewhere on the internet, for example to spot fake profiles, catfishing and romance scams. This policy explains what information the app handles, who processes it and for how long.</p>
 
-<p class="note"><strong>In short:</strong> a photo you submit is sent to a third-party face search service only to run your check, and we do not keep the photo. Your results are kept for 30 days so you can reopen them, and you can delete them at any time. We do not sell or share your personal information for advertising, and the app has no ads or analytics.</p>
+<p class="note"><strong>In short:</strong> a photo you submit is sent to a third-party face search service only to run your check, and we do not keep the photo on our servers (a small copy stays in your history on your iPhone only). Your results are kept for 30 days so you can reopen them, and you can delete them at any time. We do not sell or share your personal information for advertising, and the app has no ads or analytics.</p>
 
 <h2>1. Photos you submit</h2>
 <p>When you start a check, the app first looks for a face on your device using Apple's on-device Vision framework. This step does not send anything anywhere. If you continue, the photo (cropped to the selected face) is sent over an encrypted connection to our server and passed to <strong>FaceCheck.ID</strong>, a third-party face search service, which compares it with publicly available images on the internet and returns possible matches.</p>
 <ul>
   <li>We do not store the photo on our servers. It is held in memory only while it is sent to FaceCheck.ID.</li>
+  <li>So you can see which photo you checked, the app keeps a small copy of it in your history on your iPhone only. It is never uploaded again, is not included in device backups, and is deleted when the check leaves your history (after 30 days), when you delete that check or your history, or when you delete your account.</li>
   <li>After the search finishes, we ask FaceCheck.ID to delete the uploaded image using its deletion feature.</li>
   <li>According to FaceCheck.ID, images uploaded for a search are not added to its database, search data is fully deleted within 24 hours, and it does not keep IP addresses or HTTP request logs. See the <a href="https://facecheck.id/Face-Search/FAQ">FaceCheck.ID FAQ</a>.</li>
   <li>To find matches, FaceCheck.ID analyzes the facial features in the photo. This may be considered biometric information under some laws. We do not create, keep or use face templates ourselves.</li>
@@ -31,7 +32,7 @@
 <p>The photo is usually of another person. You may submit only a photo that you have a lawful reason to check, such as a profile photo of someone who is contacting you. See our <a href="terms.html">Terms of Use</a>.</p>
 
 <h2>2. Object search</h2>
-<p>If you use "Identify anything", the photo you choose (resized on your device) is sent over an encrypted connection to our server and passed to <strong>Google Cloud Vision</strong> (Google LLC), which suggests what the photo shows and finds web pages with the same or similar images. We do not store the photo or the results of object searches; they are shown once in the app. We keep only a count of object searches used. Google processes the image to return the answer and, according to Google, does not use images sent to the Cloud Vision API to train its models. See <a href="https://cloud.google.com/vision/docs/data-usage">Cloud Vision data usage</a>. Object search does not identify people.</p>
+<p>If you use "Identify anything", the photo you choose (resized on your device) is sent over an encrypted connection to our server and passed to <strong>Google Cloud Vision</strong> (Google LLC), which suggests what the photo shows and finds web pages with the same or similar images. We do not store the photo or the results of object searches on our servers; we keep only a count of object searches used. The app saves your object searches (a small copy of the photo and the answer) in your history on your iPhone only, for 30 days or until you delete them; they are not included in device backups. Google processes the image to return the answer and, according to Google, does not use images sent to the Cloud Vision API to train its models. See <a href="https://cloud.google.com/vision/docs/data-usage">Cloud Vision data usage</a>. Object search does not identify people.</p>
 
 <h2>3. Search results</h2>
 <p>Results are links to public web pages where a similar face appears, with a match score and a small thumbnail image from that page. We store your results for <strong>30 days</strong> so you can reopen them in your history; after that they are deleted automatically. Results from mugshot, arrest and offender-registry websites, and from adult websites, are not shown. You can delete a single result or your whole history in the app at any time.</p>
